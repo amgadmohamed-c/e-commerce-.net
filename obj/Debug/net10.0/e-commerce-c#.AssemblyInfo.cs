@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("fbc01351-3626-4d71-85c0-f5a2f0b5e525")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+987da070bdf8d5082c1d9c00f33207b48f6e5ceb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3c8899d7bad9eccec69b9d89f8f2a777e2cb09d")]
 [assembly: System.Reflection.AssemblyProductAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
