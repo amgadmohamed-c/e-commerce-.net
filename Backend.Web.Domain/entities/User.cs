@@ -1,5 +1,5 @@
 
-namespace Backend.Web.Domain ;
+namespace Backend.Web.Domain.Entities;
 
 public class User{
     public required  string Name { get; set; }
@@ -7,4 +7,5 @@ public class User{
     public required string Password { get; set; }
     public string? Address { get; set; }
     public string? Phone { get; set; }
+    public Cart? Cart { get; set; }
 }

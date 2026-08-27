@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+987da070bdf8d5082c1d9c00f33207b48f6e5ceb")]
 [assembly: System.Reflection.AssemblyProductAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("e-commerce-c#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
