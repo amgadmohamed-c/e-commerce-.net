@@ -2,6 +2,7 @@ namespace Backend.Web.Domain.Entities;
 
 public class Cart{
     public int Id { get; set; }
-    public required string UserId { get; set; }
-    public required List<CartItem> Items { get; set; }
+    public int UserId { get; set; }
+    public User User { get; set; }= null! ;
+    public List<CartItem>Items{ get; set; }= [];
 }

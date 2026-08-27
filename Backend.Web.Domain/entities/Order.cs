@@ -1,8 +1,11 @@
 namespace Backend.Web.Domain.Entities;
 
+
 public class Order{
     public int Id { get; set; }
-    public required string UserId { get; set; }
-    public required Cart Cart { get; set; }
-    public required decimal Total { get; set; }
+    public int UserId { get; set; }
+    public User User { get; set; }= null! ;
+    public List<OrderItem>Items{ get; set; }= [];
+    public double TotalPrice { get; set; }
+
 }

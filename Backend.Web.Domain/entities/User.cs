@@ -9,6 +9,7 @@ public class User{
     public string? Address { get; set; }
     public string? Phone { get; set; }
     public Cart? Cart { get; set; }
+    public List<Order>Orders { get; set; } = [] ;
     public UserRole Role { get; set; }
 
 }
