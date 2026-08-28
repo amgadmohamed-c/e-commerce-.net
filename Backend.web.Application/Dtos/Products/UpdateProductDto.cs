@@ -1,5 +1,6 @@
 namespace Backend.Web.Application.Dtos.Products;
 public class UpdateProductDto{
+    public required int ProductId { get; set; }
     public string? Name { get; set; }
     public string? Description { get; set; }
     public decimal? Price { get; set; }

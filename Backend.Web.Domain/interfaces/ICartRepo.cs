@@ -4,5 +4,5 @@ public interface ICartRepository{
     public Cart CreateCart(Cart cart);
     public Cart UpdateCart(Cart cart);
     public void DeleteCart(int cartId);
-    public Cart? GetCartById(int cartId);
+    public Cart? GetCartByUserId(int UserId);
 }
